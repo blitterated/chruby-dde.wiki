@@ -11,7 +11,9 @@ This is a recounting based on a crib sheet I kept as I manually built my first i
 ### Docker Image for MiddleMan Catch 22 #1
 MiddleMan is a gem just like any other dependency you would install. 
 It will be in the Gemfile of whatever project you pull down.
-__Q:__ How to you setup MiddleMan as a DDE service on an image, when you haven't yet run the image against your source and `bundle install`ed the gems?
+
+__Q:__ How do you setup MiddleMan as a DDE service on an image, when you haven't yet run the image against your source and `bundle install`ed the gems?
+
 __A:__ A special command like with `hrun new` and the HugoDDE.
 
 ### Docker Image for MiddleMan Catch 22 #2:
@@ -23,6 +25,7 @@ Set it up in the run file with:
 This requires the run file to be written in bash, since the chruby command is actually a bash function.
 
 __Q:__ What to do if trying to create a new site?
+
 __A:__ Don't know. Not really in the use case for this. I just want to run an old site.
 
 ## The Plan
